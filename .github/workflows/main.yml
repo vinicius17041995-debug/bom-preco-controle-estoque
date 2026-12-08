@@ -26,7 +26,7 @@ jobs:
 
       - name: Executar testes e medir cobertura
         env:
-          PYTHONPATH: sql/app:sql/app/app
+          PYTHONPATH: sql/app:sql/app/app:sql/app/app/app
         run: |
           pytest sql/app/app/tests/test_estoque.py
           coverage run -m pytest sql/app/app/tests/test_estoque.py
